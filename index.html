@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    html{
+        font-size: 62.5%;
+    }
+
+    body{
+        height: 100vh;
+        display: grid;
+        place-items: center;
+    }
+
+    .container-img{
+        width: 60vw;
+        height:50rem ;
+        border-radius: 1rem;
+        box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+        background-image: url("https://cdn.pixabay.com/photo/2025/04/08/10/42/landscape-9521261_1280.jpg");
+        background-size: cover;
+        animation: gallery 20s linear infinite;
+    }
+
+    @keyframes gallery {
+        0%{
+            background-image: url("https://cdn.pixabay.com/photo/2023/12/06/21/07/photo-8434385_1280.jpg");
+        }
+        20%{
+            background-image: url("https://cdn.pixabay.com/photo/2018/06/03/22/11/tree-3451727_1280.jpg");
+        }
+        40%{
+            background-image: url("https://cdn.pixabay.com/photo/2018/08/25/16/07/grapes-3630370_1280.jpg");
+        }
+        60%{
+            background-image: url("https://cdn.pixabay.com/photo/2020/05/05/08/05/butterfly-5131967_1280.jpg");
+        }
+        80%{
+            background-image: url("https://cdn.pixabay.com/photo/2015/12/06/20/39/photographer-1080016_1280.jpg");
+        }
+        100%{
+            background-image: url("https://cdn.pixabay.com/photo/2020/03/16/06/36/wait-for-a-call-4935894_1280.jpg");
+        }
+        
+    }
+   </style>
+</head>
+<body>
+    <div class="container-img"></div>
+</body>
+</html>
